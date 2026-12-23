@@ -1,0 +1,111 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+nav {
+    margin-top: 12px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+    padding: 6px 10px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+/* Pseudo-class on hover for links */
+nav a:hover {
+    background-color: #3b82f6;
+}
+
+/* Flexbox container for course sections */
+.course-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px 20px;
+}
+
+.course-card {
+    background-color: #ffffff;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    width: 30%;
+    min-width: 260px;
+    padding: 20px;
+    margin: 5px;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Pseudo-class on hover for course sections */
+.course-card:hover {
+    transform: translateY(-6px);
+    border-color: #1e3a8a;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+.course-card h2 {
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+.course-card p {
+    margin-bottom: 12px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #1e3a8a;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+}
+
+.btn:hover {
+    background-color: #2563eb;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #e2e8f0;
+    margin-top: 20px;
+}
+
+/* Media query for mobile screens */
+@media (max-width: 768px) {
+    .course-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .course-card {
+        width: 95%;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+}

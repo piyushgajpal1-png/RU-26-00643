@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Event Registration - TechFest 2026</title>
+</head>
+<body>
+    <h1>TechFest 2026 – Online Event Registration</h1>
+    <p>
+        Join our annual college technical festival featuring coding challenges, web design
+        competitions, and robotics showcases. Fill out the form below to reserve your spot.
+    </p>
+    <hr>
+
+    <form action="#" method="post">
+        <label for="fullname"><strong>Participant Name:</strong></label><br>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required><br><br>
+
+        <label for="email"><strong>Email Address:</strong></label><br>
+        <input type="email" id="email" name="email" placeholder="example@college.edu" required><br><br>
+
+        <label for="phone"><strong>Phone Number:</strong></label><br>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit mobile number" required><br><br>
+
+        <label for="dob"><strong>Date of Birth:</strong></label><br>
+        <input type="date" id="dob" name="dob" required><br><br>
+
+        <label><strong>Select Event Category:</strong></label><br>
+        <input type="radio" id="coding" name="category" value="Coding Challenge" required>
+        <label for="coding">Coding Challenge</label><br>
+
+        <input type="radio" id="webdesign" name="category" value="Web Design">
+        <label for="webdesign">Web Design</label><br>
+
+        <input type="radio" id="robotics" name="category" value="Robotics">
+        <label for="robotics">Robotics</label><br>
+
+        <input type="radio" id="quiz" name="category" value="Tech Quiz">
+        <label for="quiz">Tech Quiz</label><br><br>
+
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">I accept the event terms and conditions.</label><br><br>
+
+        <button type="submit">Submit Registration</button>
+        <button type="reset">Reset Form</button>
+    </form>
+</body>
+</html>

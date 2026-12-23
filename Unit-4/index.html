@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator - Practical 4</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0; min-height: 100vh; display: grid; place-items: center;
+            padding: 20px; font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #e0e7ff, #f8fafc); color: #1e293b;
+        }
+        .calculator {
+            width: min(100%, 430px); background: white; padding: 28px;
+            border-radius: 16px; box-shadow: 0 12px 35px rgba(30, 41, 59, .12);
+        }
+        h1 { margin-top: 0; color: #1e3a8a; text-align: center; }
+        label { display: block; margin: 14px 0 6px; font-weight: bold; }
+        input {
+            width: 100%; padding: 12px; border: 1px solid #cbd5e1;
+            border-radius: 8px; font-size: 16px;
+        }
+        .buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
+        button {
+            border: 0; border-radius: 8px; padding: 12px; color: white;
+            background: #1e40af; font-size: 15px; cursor: pointer;
+        }
+        button:hover { background: #2563eb; }
+        #result {
+            margin-top: 20px; padding: 14px; border-radius: 8px;
+            background: #eff6ff; font-weight: bold; min-height: 48px;
+        }
+        .note { color: #64748b; font-size: 13px; text-align: center; }
+    </style>
+</head>
+<body>
+    <main class="calculator">
+        <h1>Simple Calculator</h1>
+        <p class="note">Web Development Laboratory | Practical 4</p>
+
+        <label for="number1">First Number</label>
+        <input type="number" id="number1" placeholder="Enter first number">
+
+        <label for="number2">Second Number</label>
+        <input type="number" id="number2" placeholder="Enter second number">
+
+        <div class="buttons">
+            <button id="add">Addition (+)</button>
+            <button id="subtract">Subtraction (−)</button>
+            <button id="multiply">Multiplication (×)</button>
+            <button id="divide">Division (÷)</button>
+        </div>
+
+        <p id="result" aria-live="polite">Result will appear here.</p>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
